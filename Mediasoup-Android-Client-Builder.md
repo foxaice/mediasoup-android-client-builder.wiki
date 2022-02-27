@@ -1,4 +1,3 @@
-# Mediasoup Android Client Builder 
 Проект со скриптами для облегчения сборки Mediasoup client с WebRTC под Android OS.
 
 </br>
