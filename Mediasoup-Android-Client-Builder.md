@@ -26,11 +26,11 @@
 
 `2_inject_prebuild_dependencies.sh` - задаёт зависимости на время сборки.
 
-`3_get_webrtc_android_sources.sh` - скрипт для выкачивания исходников WebRTC
+`3_get_webrtc_android_sources.sh` - скрипт для выкачивания исходников WebRTC.
 
-`4_checkout_webrtc_working_branch.sh` - скрипт для выбора определённой версии WebRTC
+`4_checkout_webrtc_working_branch.sh` - скрипт для выбора определённой версии WebRTC. Список версий WebRTC можно найти по [ссылке](https://chromiumdash.appspot.com/branches)
 
-`5_build_webrtc.sh` - сборка WebRTC
+`5_build_webrtc.sh` - сборка WebRTC.
 
 `6_get_actual_android_mediasoup_client_version.sh` - скрипт для выкачивания исходников Mediasoup-client-android.
 
@@ -43,3 +43,4 @@
 
 ## Дополнительная информация
 Сборка осуществлялась на [Ubuntu 20.04.4 LTS](https://releases.ubuntu.com/20.04/)
+[Список версий WebRTC](https://chromiumdash.appspot.com/branches)
