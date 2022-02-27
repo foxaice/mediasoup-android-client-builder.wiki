@@ -43,4 +43,5 @@
 
 ## Дополнительная информация
 Сборка осуществлялась на [Ubuntu 20.04.4 LTS](https://releases.ubuntu.com/20.04/)
+
 [Список версий WebRTC](https://chromiumdash.appspot.com/branches)
