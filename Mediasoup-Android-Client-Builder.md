@@ -43,5 +43,7 @@
 
 ## Дополнительная информация
 Сборка осуществлялась на [Ubuntu 20.04.4 LTS](https://old-releases.ubuntu.com/releases/20.04/ubuntu-20.04.4-desktop-amd64.iso)
+<br/>
+(во время работы скрипта желательно отключить функцию **Blank Screen**: `Settings -> Power -> Blank Screen -> Never`)
 
 [Список версий WebRTC](https://chromiumdash.appspot.com/branches)
