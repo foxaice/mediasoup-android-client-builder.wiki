@@ -46,4 +46,6 @@
 <br/>
 (во время работы скрипта желательно отключить функцию **Blank Screen**: `Settings -> Power -> Blank Screen -> Never`)
 
+Рекомендовано зарезервировать **75GB** пространства на диске для комфортной сборки
+
 [Список версий WebRTC](https://chromiumdash.appspot.com/branches)
